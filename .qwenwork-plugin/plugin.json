@@ -1,0 +1,20 @@
+{
+  "name": "zhisaitong",
+  "displayName": "智赛通",
+  "version": "1.1.3",
+  "description": "Campus competition suite: analyze the notice, judge eligibility, build a verified schedule, check material gaps (including ffprobe-measured video duration/size/resolution and pending-action gating) and re-check after supplemental submission. Formal runs require a validated planner-manifest; official deadlines are resolved per task topic with conflict detection; simulation isolation is normalized end-to-end.",
+  "descriptionZh": "校园竞赛「规划→排期→材料合规」统一套件：解读通知、判断资格、生成排期与倒排、材料缺件初检（含 ffprobe 视频时长/大小/分辨率实测与不通过进入待处理）与补交复检；正式运行强制校验 planner-manifest 证据清单，官方截止按任务事项与证据冲突判定，isolation 空白/大小写统一归一化，内置样例仅演练模式可用。",
+  "author": {
+    "name": "0ljc0"
+  },
+  "category": "education",
+  "tags": [
+    "campus-competition",
+    "planner",
+    "schedule",
+    "material-compliance"
+  ],
+  "skills": [
+    "skills/zhisaitong"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "competition": {
+    "name": "第5届高校智能机器人设计挑战赛（合成样本）",
+    "edition_conflicts": []
+  },
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "kind": "user_file",
+      "ref": "samples/newnotice-robo/通知-第5届机器人挑战赛(合成).txt",
+      "content_sha256": "ccd64e273d8027816c50efda7a3cb0534d99dfcac64f96c21b2218b40820be1f",
+      "self_declared_official": true,
+      "read_status": {
+        "range": "全文",
+        "method": "pasted",
+        "failures": []
+      },
+      "read_by": "campus-competition-planner@0.3.1",
+      "read_at": "2026-12-07"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV-01",
+      "source_id": "SRC-01",
+      "locator": "3、提交材料",
+      "quote": "(1)设计说明书（PDF）",
+      "verified_by": "planner@0.3.1",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "evidence_id": "EV-02",
+      "source_id": "SRC-01",
+      "locator": "4、提交截止",
+      "quote": "提交截止：2027-02-10 24:00",
+      "verified_by": "planner@0.3.1",
+      "verified_at": "2026-12-07"
+    }
+  ],
+  "node_annotations": {
+    "T-07": {
+      "evidence_refs": [
+        "EV-02"
+      ],
+      "conflict_refs": []
+    },
+    "T-03": {
+      "evidence_refs": [
+        "EV-01"
+      ],
+      "conflict_refs": []
+    }
+  },
+  "isolation": "simulation",
+  "fixture_note": "Synthetic test fixture only. Never evidence for a real competition."
+}

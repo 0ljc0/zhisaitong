@@ -1,0 +1,33 @@
+# Python / local environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated outputs / private inputs
+/runs/
+/repro/
+/run-output/
+/dist/
+/build/
+/zip-extract/
+/verification.json
+/RESULTS*.md
+/private/
+/local-data/
+/samples/hbust-aiagent-2026/
+*.log
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json

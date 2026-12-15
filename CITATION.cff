@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use ZhiSaiTong, please cite this software."
+title: "ZhiSaiTong (智赛通)"
+type: software
+version: "1.1.3"
+license: MIT
+authors:
+  - name: "0ljc0"
+    website: "https://github.com/0ljc0"
+repository-code: "https://github.com/0ljc0/zhisaitong"
